@@ -11,9 +11,12 @@
 - `verify/` — 검증 스크린샷과 QA 리포트
 - `_work/` — 로고 추출·빌드·검증 스크립트
 
-## 배포
+## 배포 (라이브)
 
-정적 호스팅(GitHub Pages, Netlify 등)의 한 디렉터리에 `index.html`, `products.json`, `assets/`를 올리면 그대로 동작합니다. 별도 빌드나 서버 코드는 필요 없습니다.
+- **https://jung-deb.github.io/rainbow-mall-sample/** (GitHub Pages · `JUNG-deb/rainbow-mall-sample` · main 브랜치 루트)
+- 배포 파일: `index.html`, `products.json`, `assets/` (검증용 `verify/`, 미리보기 HTML, ZIP은 제외)
+- 카톡 미리보기: `og:url` · `og:image` · `twitter:image`는 절대 HTTPS URL(`…/assets/og-rainbow-mall.png`, 1200×630 PNG)이며 HTML 안에 정적으로 들어 있습니다.
+- 다시 배포할 때: 이 폴더에서 `index.html`·`products.json`·`assets/`를 수정해 커밋·푸시하면 1~2분 뒤 반영됩니다. (한 번에 13MB 안팎씩 나눠 푸시해야 413 오류를 피합니다.)
 
 ## 연락처 (샘플에 반영)
 
